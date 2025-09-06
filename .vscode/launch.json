@@ -1,0 +1,126 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "singlylinkedlist",
+            "request": "launch",
+            "mainClass": "DSA.singlylinkedlist",
+            "projectName": "Java course_fafeff65"
+        },
+        {
+            "type": "java",
+            "name": "singlylinkedlist$ListNode",
+            "request": "launch",
+            "mainClass": "DSA.singlylinkedlist$ListNode",
+            "projectName": "Java course_fafeff65"
+        },
+        {
+            "type": "java",
+            "name": "ArrayQuestion",
+            "request": "launch",
+            "mainClass": "ArrayQuestion",
+            "projectName": "Java course_fafeff65"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "Tree.Main",
+            "projectName": "Java course_fafeff65"
+        },
+        {
+            "type": "java",
+            "name": "Runner",
+            "request": "launch",
+            "mainClass": "Queue.Runner",
+            "projectName": "Java course_fafeff65"
+        },
+        {
+            "type": "java",
+            "name": "Runner",
+            "request": "launch",
+            "mainClass": "stack.Runner",
+            "projectName": "Java course_fafeff65"
+        },
+        {
+            "type": "java",
+            "name": "Runner",
+            "request": "launch",
+            "mainClass": "linkedList.Runner",
+            "projectName": "Java course_fafeff65"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "Collection",
+            "request": "launch",
+            "mainClass": "Collection",
+            "projectName": "Java course_fafeff65"
+        },
+        {
+            "type": "java",
+            "name": "Hello",
+            "request": "launch",
+            "mainClass": "Hello",
+            "projectName": "Java course_fafeff65"
+        },
+        {
+            "type": "java",
+            "name": "LinearAndBinarysearch",
+            "request": "launch",
+            "mainClass": "LinearAndBinarysearch",
+            "projectName": "Java course_fafeff65"
+        },
+        {
+            "type": "java",
+            "name": "Sorting",
+            "request": "launch",
+            "mainClass": "Sorting",
+            "projectName": "Java course_fafeff65"
+        },
+        {
+            "type": "java",
+            "name": "Sorting1",
+            "request": "launch",
+            "mainClass": "Sorting1",
+            "projectName": "Java course_fafeff65"
+        },
+        {
+            "type": "java",
+            "name": "StreamExample",
+            "request": "launch",
+            "mainClass": "StreamExample",
+            "projectName": "Java course_fafeff65"
+        },
+        {
+            "type": "java",
+            "name": "ThreadExample",
+            "request": "launch",
+            "mainClass": "ThreadExample",
+            "projectName": "Java course_fafeff65"
+        },
+        {
+            "type": "java",
+            "name": "bubblesort",
+            "request": "launch",
+            "mainClass": "bubblesort",
+            "projectName": "Java course_fafeff65"
+        },
+        {
+            "type": "java",
+            "name": "sortQuick",
+            "request": "launch",
+            "mainClass": "sortQuick",
+            "projectName": "Java course_fafeff65"
+        }
+    ]
+}
